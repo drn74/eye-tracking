@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# MediaPipe model (large binary, download separately)
+*.task
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code internal state (agent memory, settings)
+.claude/
+
+# Development artefacts not useful to the public
+old_head_tracker.py
+todolist.md
